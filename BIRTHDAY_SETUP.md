@@ -18,7 +18,7 @@ public/birthday/
 
 Seven local screenshots and seven album photographs are organized in these folders. Album video thumbnails are kept beside the video files as posters, not presented as photographs. JPG, JPEG, PNG and WebP images and MP4/WebM videos are automatically discovered. Keep filenames simple and case-correct for Linux deployment.
 
-Edit `config/birthday.php` to change `name`, `short_name`, `nickname`, `sender`, and `date`. The birthday date is deliberately `null` until supplied. Edit `messages`, `chapters` and `letter` to personalize the writing. In each `galleries` group, list filenames in the desired order and edit `caption`; unlisted files follow in filename order. `rotate => -90` corrects sideways photographs in the page without modifying the originals. `videos` controls video order, captions and optional poster filenames. `features` toggles individual sections.
+Edit `config/birthday.php` to change `name`, `short_name`, `nickname`, `sender`, and `date`. The birthday date is deliberately `null` until supplied. Edit `messages`, `chapters` and `letter` to personalize the writing. In each `galleries` group, list filenames in the desired order and edit `caption`; unlisted files follow in filename order. `rotate => 90` corrects sideways photographs in the page without modifying the originals. `videos` controls video order, captions and optional poster filenames. `features` toggles individual sections.
 
 Put optional music in `public/birthday/music`, then set `music` to its filename, for example `'music' => 'our-song.mp3'`. Playback begins only when she clicks the music control. Playing a video pauses music and the other videos. Empty media sections are hidden in production; local development includes gentle fallback messages.
 

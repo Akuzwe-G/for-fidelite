@@ -28,10 +28,10 @@ return [
         'memories' => [],
         'silly' => [
             ['file' => 'no-explanation.png', 'caption' => 'No explanation will be provided.'],
-            ['file' => 'serious-professionals.jpg', 'caption' => 'Two very serious professionals.', 'rotate' => -90],
-            ['file' => 'free-entertainment.jpg', 'caption' => 'The friendship came with free entertainment.', 'rotate' => -90],
-            ['file' => 'between-us.jpg', 'caption' => 'This stays between us. And this website.', 'rotate' => -90],
-            ['file' => 'hr-look-away.jpg', 'caption' => 'HR, please look away.', 'rotate' => -90],
+            ['file' => 'serious-professionals.jpg', 'caption' => 'Two very serious professionals.', 'rotate' => 90],
+            ['file' => 'free-entertainment.jpg', 'caption' => 'The friendship came with free entertainment.', 'rotate' => 90],
+            ['file' => 'between-us.jpg', 'caption' => 'This stays between us. And this website.', 'rotate' => 90],
+            ['file' => 'hr-look-away.jpg', 'caption' => 'HR, please look away.', 'rotate' => 90],
         ],
         'portraits' => [
             ['file' => 'champagne-girl.png', 'caption' => 'She deserves her flowers.'],
@@ -39,8 +39,8 @@ return [
         ],
         'together' => [
             ['file' => 'same-friendship.jpg', 'caption' => 'Different places. Same friendship.'],
-            ['file' => 'peace-signs.jpg', 'caption' => 'Our little collection of moments.', 'rotate' => -90],
-            ['file' => 'long-walk-home.png', 'caption' => 'A little memory from the long walks home.', 'rotate' => -90],
+            ['file' => 'peace-signs.jpg', 'caption' => 'Our little collection of moments.', 'rotate' => 90],
+            ['file' => 'long-walk-home.png', 'caption' => 'A little memory from the long walks home.', 'rotate' => 90],
         ],
     ],
     'videos' => [
